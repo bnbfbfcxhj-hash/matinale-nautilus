@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>La Matinale du Nautilus</title>
+  <link>https://bnbfbfcxhj-hash.github.io/matinale-nautilus/</link>
+  <atom:link href="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>fr</language>
+  <description>Chaque matin, Jules et le capitaine Nemo font le tour de ce qui compte : le monde, la France, les marchés, la tech, le sport, une rubrique pour apprendre quelque chose et un texte à méditer. Podcast privé, voix de synthèse.</description>
+  <itunes:summary>Chaque matin, Jules et le capitaine Nemo font le tour de ce qui compte : le monde, la France, les marchés, la tech, le sport, une rubrique pour apprendre quelque chose et un texte à méditer. Podcast privé, voix de synthèse.</itunes:summary>
+  <itunes:author>La Matinale du Nautilus</itunes:author>
+  <itunes:owner><itunes:name>La Matinale du Nautilus</itunes:name></itunes:owner>
+  <itunes:image href="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/cover.jpg"/>
+  <image><url>https://bnbfbfcxhj-hash.github.io/matinale-nautilus/cover.jpg</url><title>La Matinale du Nautilus</title><link>https://bnbfbfcxhj-hash.github.io/matinale-nautilus/</link></image>
+  <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <itunes:block>yes</itunes:block>
+  <lastBuildDate>Sat, 05 Dec 2026 06:01:01 +0000</lastBuildDate>
+  <item>
+   <title>Samedi 5 décembre 2026 : Nvidia manque ses comptes et avoue des failles de contrôle</title>
+   <description>Le sujet du jour : Nvidia rate la date limite de son rapport trimestriel et reconnaît des faiblesses significatives de contrôle interne. Idée bourse : TSMC avant son chiffre d'affaires de novembre. Escale à Cagliari pour les géants de Mont'e Prama et la civilisation nuragique, et clôture sur le hadith du licite et de l'illicite, sixième des Quarante d'An-Nawawi.</description>
+   <itunes:summary>Le sujet du jour : Nvidia rate la date limite de son rapport trimestriel et reconnaît des faiblesses significatives de contrôle interne. Idée bourse : TSMC avant son chiffre d'affaires de novembre. Escale à Cagliari pour les géants de Mont'e Prama et la civilisation nuragique, et clôture sur le hadith du licite et de l'illicite, sixième des Quarante d'An-Nawawi.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-05.mp3</guid>
+   <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-05.mp3" length="24035085" type="audio/mpeg"/>
+   <itunes:duration>00:33:22</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Vendredi 4 décembre 2026 : l'alerte de la NSA sur le chiffrement fait plonger le bitcoin</title>
+   <description>Le sujet du jour : l'avertissement de la NSA sur les découvertes des IA en cryptographie et la chute du bitcoin. En bourse, Adobe avant ses résultats du 9 décembre. Escale à Valence pour l'histoire du néroli et de la fleur d'oranger, puis clôture sur la sourate Al-Joumou'a, versets 9 à 11.</description>
+   <itunes:summary>Le sujet du jour : l'avertissement de la NSA sur les découvertes des IA en cryptographie et la chute du bitcoin. En bourse, Adobe avant ses résultats du 9 décembre. Escale à Valence pour l'histoire du néroli et de la fleur d'oranger, puis clôture sur la sourate Al-Joumou'a, versets 9 à 11.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-04.mp3</guid>
+   <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-04.mp3" length="24993549" type="audio/mpeg"/>
+   <itunes:duration>00:34:42</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Jeudi 3 décembre 2026 : la mort de Warren Buffett et l'avenir de Berkshire</title>
+   <description>Sujet du jour : la disparition de Warren Buffett à 96 ans, son héritage et la succession chez Berkshire Hathaway. Idée bourse : Airbus avant ses livraisons officielles de novembre. Escale à Gibraltar pour l'histoire de Tariq ibn Ziyad et clôture avec le hadith n°5 des Quarante d'An-Nawawi sur l'innovation.</description>
+   <itunes:summary>Sujet du jour : la disparition de Warren Buffett à 96 ans, son héritage et la succession chez Berkshire Hathaway. Idée bourse : Airbus avant ses livraisons officielles de novembre. Escale à Gibraltar pour l'histoire de Tariq ibn Ziyad et clôture avec le hadith n°5 des Quarante d'An-Nawawi sur l'innovation.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-03.mp3</guid>
+   <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-03.mp3" length="23800077" type="audio/mpeg"/>
+   <itunes:duration>00:33:03</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mercredi 2 décembre 2026 : la vague de cyberattaques dopées à l'IA</title>
+   <description>Le sujet du jour : les cyberattaques menées avec l'outil Artex contre le Canada, le Royaume-Uni et la Commission européenne. En bourse, SpaceX avant la fin de la période de blocage du 8 décembre. Escale à Lisbonne pour la chute de la dynastie d'Aviz, d'Alcácer Quibir à la Restauration de 1640, et clôture avec la sourate Al-Asr.</description>
+   <itunes:summary>Le sujet du jour : les cyberattaques menées avec l'outil Artex contre le Canada, le Royaume-Uni et la Commission européenne. En bourse, SpaceX avant la fin de la période de blocage du 8 décembre. Escale à Lisbonne pour la chute de la dynastie d'Aviz, d'Alcácer Quibir à la Restauration de 1640, et clôture avec la sourate Al-Asr.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-02.mp3</guid>
+   <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-02.mp3" length="24827661" type="audio/mpeg"/>
+   <itunes:duration>00:34:28</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mardi 1er décembre 2026 : l'Espagne bascule à droite</title>
+   <description>Sujet du jour : la victoire du Parti populaire et de Vox aux législatives espagnoles. En bourse, Inditex à la veille de ses résultats. Escale à La Corogne au pied de la tour d'Hercule pour une découverte des mythologies du monde, et clôture sur le quatrième hadith d'An-Nawawi.</description>
+   <itunes:summary>Sujet du jour : la victoire du Parti populaire et de Vox aux législatives espagnoles. En bourse, Inditex à la veille de ses résultats. Escale à La Corogne au pied de la tour d'Hercule pour une découverte des mythologies du monde, et clôture sur le quatrième hadith d'An-Nawawi.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-01.mp3</guid>
+   <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-01.mp3" length="24158637" type="audio/mpeg"/>
+   <itunes:duration>00:33:33</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Lundi 30 novembre 2026 : Jensen Huang, le patron de Nvidia, face au Congrès</title>
+   <description>Le sujet du jour : l'affaire Jensen Huang et les exportations de puces avant ses auditions au Congrès. L'idée bourse porte sur Marvell avant ses résultats, le Nautilus quitte Calais pour Brest avec l'histoire du chronomètre de marine, et la clôture médite le verset 6 de la sourate Al-Houjourat sur la vérification des nouvelles.</description>
+   <itunes:summary>Le sujet du jour : l'affaire Jensen Huang et les exportations de puces avant ses auditions au Congrès. L'idée bourse porte sur Marvell avant ses résultats, le Nautilus quitte Calais pour Brest avec l'histoire du chronomètre de marine, et la clôture médite le verset 6 de la sourate Al-Houjourat sur la vérification des nouvelles.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-11-30.mp3</guid>
+   <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-11-30.mp3" length="26265357" type="audio/mpeg"/>
+   <itunes:duration>00:36:28</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Dimanche 29 novembre 2026 : le détroit d'Ormuz sous tension, entre blocus de l'Iran, mines et pétrole</title>
+   <description>Édition longue du dimanche. Le bilan de la semaine dans le monde et en France, du retour de Jensen Huang chez Nvidia à l'avertissement de Standard and Poor's sur la note française. Grand dossier : le détroit d'Ormuz, le blocus américain de l'Iran et le marché du pétrole. En clôture, le hadith de Gabriel sur l'islam, la foi et l'excellence, rapporté par Mouslim.</description>
+   <itunes:summary>Édition longue du dimanche. Le bilan de la semaine dans le monde et en France, du retour de Jensen Huang chez Nvidia à l'avertissement de Standard and Poor's sur la note française. Grand dossier : le détroit d'Ormuz, le blocus américain de l'Iran et le marché du pétrole. En clôture, le hadith de Gabriel sur l'islam, la foi et l'excellence, rapporté par Mouslim.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-11-29.mp3</guid>
+   <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-11-29.mp3" length="23852781" type="audio/mpeg"/>
+   <itunes:duration>00:33:07</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Samedi 28 novembre 2026 : S&amp;P menace de dégrader la note de la France</title>
+   <description>Sujet du jour : l'agence Standard and Poor's maintient la note de la France à A+ mais passe sa perspective à négative, le jour où l'Insee confirme la récession. Point bourse : la meilleure semaine de Wall Street depuis avril 2025, l'agenda de la semaine et trois thèses à suivre (Fed, pétrole, financement de l'IA). Clôture : Coran, sourate At-Talaq, versets 2 et 3, sur la crainte d'Allah et la confiance en Lui.</description>
+   <itunes:summary>Sujet du jour : l'agence Standard and Poor's maintient la note de la France à A+ mais passe sa perspective à négative, le jour où l'Insee confirme la récession. Point bourse : la meilleure semaine de Wall Street depuis avril 2025, l'agenda de la semaine et trois thèses à suivre (Fed, pétrole, financement de l'IA). Clôture : Coran, sourate At-Talaq, versets 2 et 3, sur la crainte d'Allah et la confiance en Lui.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-11-28.mp3</guid>
+   <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-11-28.mp3" length="17329581" type="audio/mpeg"/>
+   <itunes:duration>00:24:04</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Bande-annonce</title>
+   <description>Jules et le capitaine Nemo présentent La Matinale du Nautilus.</description>
+   <itunes:summary>Jules et le capitaine Nemo présentent La Matinale du Nautilus.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-bande-annonce.mp3</guid>
+   <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-bande-annonce.mp3" length="497133" type="audio/mpeg"/>
+   <itunes:duration>00:00:41</itunes:duration>
+   <itunes:episodeType>trailer</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>
