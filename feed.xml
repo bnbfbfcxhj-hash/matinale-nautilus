@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>La Matinale du Nautilus</title>
+  <link>https://bnbfbfcxhj-hash.github.io/matinale-nautilus/</link>
+  <atom:link href="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>fr</language>
+  <description>Chaque matin, Jules et le capitaine Nemo font le tour de ce qui compte : le monde, la France, les marchés, la tech, le sport, une rubrique pour apprendre quelque chose et un texte à méditer. Podcast privé, voix de synthèse.</description>
+  <itunes:summary>Chaque matin, Jules et le capitaine Nemo font le tour de ce qui compte : le monde, la France, les marchés, la tech, le sport, une rubrique pour apprendre quelque chose et un texte à méditer. Podcast privé, voix de synthèse.</itunes:summary>
+  <itunes:author>La Matinale du Nautilus</itunes:author>
+  <itunes:owner><itunes:name>La Matinale du Nautilus</itunes:name></itunes:owner>
+  <itunes:image href="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/cover.jpg"/>
+  <image><url>https://bnbfbfcxhj-hash.github.io/matinale-nautilus/cover.jpg</url><title>La Matinale du Nautilus</title><link>https://bnbfbfcxhj-hash.github.io/matinale-nautilus/</link></image>
+  <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <itunes:block>yes</itunes:block>
+  <lastBuildDate>Sat, 19 Dec 2026 05:56:32 +0000</lastBuildDate>
+  <item>
+   <title>Samedi 19 décembre 2026 : le budget 2027 enfin adopté</title>
+   <description>Le budget 2027 définitivement adopté après le rejet des dernières motions de censure : ce qu'il contient et ce qu'il faut surveiller. Idée bourse : l'or après sa chute d'un tiers depuis janvier. Escale à Oran pour la lingua franca méditerranéenne, et clôture sur le hadith « Ne te mets pas en colère » (Nawawi n°16).</description>
+   <itunes:summary>Le budget 2027 définitivement adopté après le rejet des dernières motions de censure : ce qu'il contient et ce qu'il faut surveiller. Idée bourse : l'or après sa chute d'un tiers depuis janvier. Escale à Oran pour la lingua franca méditerranéenne, et clôture sur le hadith « Ne te mets pas en colère » (Nawawi n°16).</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-19.mp3</guid>
+   <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-19.mp3" length="23741325" type="audio/mpeg"/>
+   <itunes:duration>00:32:58</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Vendredi 18 décembre 2026 : l'Iran ouvre une nouvelle phase dans le détroit d'Ormuz</title>
+   <description>Huit pétroliers touchés en une journée dans le Golfe : ce que cache la nouvelle phase annoncée par l'Iran à Ormuz. En bourse, Nike après des résultats plombés par la Chine. Escale à Béjaïa, l'ancienne Bougie, où Fibonacci a appris le calcul qui a donné naissance à la valeur actuelle. Clôture avec les versets 23 et 24 de la sourate Al-Kahf.</description>
+   <itunes:summary>Huit pétroliers touchés en une journée dans le Golfe : ce que cache la nouvelle phase annoncée par l'Iran à Ormuz. En bourse, Nike après des résultats plombés par la Chine. Escale à Béjaïa, l'ancienne Bougie, où Fibonacci a appris le calcul qui a donné naissance à la valeur actuelle. Clôture avec les versets 23 et 24 de la sourate Al-Kahf.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-18.mp3</guid>
+   <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-18.mp3" length="24508845" type="audio/mpeg"/>
+   <itunes:duration>00:34:02</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Jeudi 17 décembre 2026 : la BCE serre la vis une dernière fois sous Lagarde</title>
+   <description>Sujet du jour : la Banque centrale européenne s'apprête à relever ses taux à 2,75 % pendant que Pablo Hernández de Cos est nommé à sa tête. En bourse, STMicroelectronics après son nouveau contrat avec Amazon. Escale à Nabeul pour l'histoire de la harissa, et clôture avec le hadith 13 des Quarante d'An-Nawawi sur l'amour pour son frère.</description>
+   <itunes:summary>Sujet du jour : la Banque centrale européenne s'apprête à relever ses taux à 2,75 % pendant que Pablo Hernández de Cos est nommé à sa tête. En bourse, STMicroelectronics après son nouveau contrat avec Amazon. Escale à Nabeul pour l'histoire de la harissa, et clôture avec le hadith 13 des Quarante d'An-Nawawi sur l'amour pour son frère.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-17.mp3</guid>
+   <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-17.mp3" length="23968557" type="audio/mpeg"/>
+   <itunes:duration>00:33:17</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mercredi 16 décembre 2026 : Zelensky prêt à se retirer pour la paix</title>
+   <description>Volodymyr Zelensky se dit prêt à quitter le pouvoir si la guerre s'arrête, au moment de la trêve de Noël et du grand échange de prisonniers. En bourse, Pfizer après son avertissement sur 2027. Escale à Tripoli pour raconter la ville survivante des trois cités, et clôture sur le verset 53 de la sourate Az-Zumar.</description>
+   <itunes:summary>Volodymyr Zelensky se dit prêt à quitter le pouvoir si la guerre s'arrête, au moment de la trêve de Noël et du grand échange de prisonniers. En bourse, Pfizer après son avertissement sur 2027. Escale à Tripoli pour raconter la ville survivante des trois cités, et clôture sur le verset 53 de la sourate Az-Zumar.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-16.mp3</guid>
+   <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-16.mp3" length="24464205" type="audio/mpeg"/>
+   <itunes:duration>00:33:58</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mardi 15 décembre 2026 : la Belgique sans gouvernement</title>
+   <description>Le sujet du jour : la chute du gouvernement De Wever et le bras de fer avec Vooruit. En bourse, Stellantis à son plus bas historique. Escale à Benghazi pour une découverte des métiers oubliés : les pêcheurs d'éponges en scaphandre de Kalymnos. Clôture avec le douzième hadith d'An-Nawawi sur l'art de délaisser ce qui ne nous concerne pas.</description>
+   <itunes:summary>Le sujet du jour : la chute du gouvernement De Wever et le bras de fer avec Vooruit. En bourse, Stellantis à son plus bas historique. Escale à Benghazi pour une découverte des métiers oubliés : les pêcheurs d'éponges en scaphandre de Kalymnos. Clôture avec le douzième hadith d'An-Nawawi sur l'art de délaisser ce qui ne nous concerne pas.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-15.mp3</guid>
+   <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-15.mp3" length="24517485" type="audio/mpeg"/>
+   <itunes:duration>00:34:03</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Lundi 14 décembre 2026 : l'Iran et la menace sur les bases américaines en Europe</title>
+   <description>Le sujet du jour : la campagne clandestine prêtée à l'Iran contre les bases américaines en Europe, avec aussi le G20 de Doral et les motions de censure en France. En bourse, Oracle avant ses résultats. Escale à Marsa Matrouh pour l'histoire du premier chemin de fer d'Afrique, puis le verset 11 de la sourate Ar-Ra'd.</description>
+   <itunes:summary>Le sujet du jour : la campagne clandestine prêtée à l'Iran contre les bases américaines en Europe, avec aussi le G20 de Doral et les motions de censure en France. En bourse, Oracle avant ses résultats. Escale à Marsa Matrouh pour l'histoire du premier chemin de fer d'Afrique, puis le verset 11 de la sourate Ar-Ra'd.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-14.mp3</guid>
+   <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-14.mp3" length="25469901" type="audio/mpeg"/>
+   <itunes:duration>00:35:22</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Dimanche 13 décembre 2026 : Trump et Xi au G20 de Doral, la trêve commerciale en sursis</title>
+   <description>Grand dossier : le dîner Trump-Xi du 15 décembre en marge du G20 de Doral et la trêve commerciale qui expire le 10 janvier. Bilan bourse de la semaine, retour sur les six idées et les trois thèses. Escale à Port-Saïd pour la migration lessepsienne des espèces de la mer Rouge, et en clôture le hadith 11 des Quarante d'An-Nawawi sur le doute et la sérénité.</description>
+   <itunes:summary>Grand dossier : le dîner Trump-Xi du 15 décembre en marge du G20 de Doral et la trêve commerciale qui expire le 10 janvier. Bilan bourse de la semaine, retour sur les six idées et les trois thèses. Escale à Port-Saïd pour la migration lessepsienne des espèces de la mer Rouge, et en clôture le hadith 11 des Quarante d'An-Nawawi sur le doute et la sérénité.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-13.mp3</guid>
+   <pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-13.mp3" length="32355693" type="audio/mpeg"/>
+   <itunes:duration>00:44:56</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Samedi 12 décembre 2026 : OpenAI rate ses objectifs, qui paiera la facture de l'IA ?</title>
+   <description>Le sujet du jour : OpenAI en retard de 42 % sur ses objectifs de revenus et la question du financement de l'intelligence artificielle. En bourse, Aravel, l'ex-Air France-KLM, après la chute du pétrole. Escale à Mersin et découverte anthropologique de Çatal Höyük, puis le verset 12 de la sourate Al-Houjourate sur la suspicion et la médisance.</description>
+   <itunes:summary>Le sujet du jour : OpenAI en retard de 42 % sur ses objectifs de revenus et la question du financement de l'intelligence artificielle. En bourse, Aravel, l'ex-Air France-KLM, après la chute du pétrole. Escale à Mersin et découverte anthropologique de Çatal Höyük, puis le verset 12 de la sourate Al-Houjourate sur la suspicion et la médisance.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-12.mp3</guid>
+   <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-12.mp3" length="24159501" type="audio/mpeg"/>
+   <itunes:duration>00:33:33</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Vendredi 11 décembre 2026 : Wall Street chute, la Fed et le financement de l'IA</title>
+   <description>Sujet du jour : la chute de 3 % de Wall Street entre hausse de taux de la Fed, inflation à 3,7 % et pause du chantier Nscale pour Anthropic. Bourse : l'écart entre le cours de M6 et l'offre de TF1. Escale à Rhodes pour la rubrique science consacrée au mécanisme d'Anticythère, et clôture sur le dixième hadith d'An-Nawawi, Allah est bon et n'accepte que ce qui est bon.</description>
+   <itunes:summary>Sujet du jour : la chute de 3 % de Wall Street entre hausse de taux de la Fed, inflation à 3,7 % et pause du chantier Nscale pour Anthropic. Bourse : l'écart entre le cours de M6 et l'offre de TF1. Escale à Rhodes pour la rubrique science consacrée au mécanisme d'Anticythère, et clôture sur le dixième hadith d'An-Nawawi, Allah est bon et n'accepte que ce qui est bon.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-11.mp3</guid>
+   <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-11.mp3" length="24319053" type="audio/mpeg"/>
+   <itunes:duration>00:33:46</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Jeudi 10 décembre 2026 : l'extrême droite prend la tête d'un Land allemand</title>
+   <description>Sujet du jour : l'AfD prend la tête de la Saxe-Anhalt, une première depuis la guerre. Idée bourse : Micron avant ses résultats du 17 décembre. Escale à Izmir pour la rubrique explorateurs, Ibn Battuta en Anatolie, et clôture avec la sourate Louqmane, versets 18 et 19.</description>
+   <itunes:summary>Sujet du jour : l'AfD prend la tête de la Saxe-Anhalt, une première depuis la guerre. Idée bourse : Micron avant ses résultats du 17 décembre. Escale à Izmir pour la rubrique explorateurs, Ibn Battuta en Anatolie, et clôture avec la sourate Louqmane, versets 18 et 19.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-10.mp3</guid>
+   <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-10.mp3" length="24925005" type="audio/mpeg"/>
+   <itunes:duration>00:34:37</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mercredi 9 décembre 2026 : shutdown, Iran et troupes en Europe, le Congrès contre la montre</title>
+   <description>Sujet du jour : à trois jours de la date butoir budgétaire, le Congrès américain se déchire sur la guerre contre l'Iran et le Pentagone menace l'aide à l'Ukraine et les troupes en Europe. Idée bourse : Costco avant ses résultats du 10 décembre. Escale à Istanbul, découverte sur une société secrète, le Comité Union et Progrès des Jeunes-Turcs, et clôture sur le neuvième hadith des Quarante d'An-Nawawi.</description>
+   <itunes:summary>Sujet du jour : à trois jours de la date butoir budgétaire, le Congrès américain se déchire sur la guerre contre l'Iran et le Pentagone menace l'aide à l'Ukraine et les troupes en Europe. Idée bourse : Costco avant ses résultats du 10 décembre. Escale à Istanbul, découverte sur une société secrète, le Comité Union et Progrès des Jeunes-Turcs, et clôture sur le neuvième hadith des Quarante d'An-Nawawi.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-09.mp3</guid>
+   <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-09.mp3" length="24656013" type="audio/mpeg"/>
+   <itunes:duration>00:34:14</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mardi 8 décembre 2026 : Tesla et SpaceX, la fusion géante n'aura pas lieu</title>
+   <description>Le sujet du jour : pourquoi Tesla et SpaceX ont renoncé à la plus grande fusion de l'histoire. Au point bourse, le cuivre à trois semaines d'une possible taxe américaine. Le Nautilus fait escale à Délos, l'île sacrée où il était interdit de naître et de mourir, et l'épisode se termine avec les versets 5 et 6 de la sourate Ach-Charh sur la difficulté et la facilité.</description>
+   <itunes:summary>Le sujet du jour : pourquoi Tesla et SpaceX ont renoncé à la plus grande fusion de l'histoire. Au point bourse, le cuivre à trois semaines d'une possible taxe américaine. Le Nautilus fait escale à Délos, l'île sacrée où il était interdit de naître et de mourir, et l'épisode se termine avec les versets 5 et 6 de la sourate Ach-Charh sur la difficulté et la facilité.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-08.mp3</guid>
+   <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-08.mp3" length="25722189" type="audio/mpeg"/>
+   <itunes:duration>00:35:43</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Lundi 7 décembre 2026 : Israël, Eisenkot face au vote qui peut écarter Netanyahou</title>
+   <description>Le sujet du jour : Gadi Eisenkot annonce un gouvernement minoritaire qui pourrait mettre fin au règne de Benyamin Netanyahou, et le vote de confiance qui reste à gagner. L'idée bourse : le yen japonais avant la décision de la Banque du Japon du 18 décembre. Escale à Ithaque pour une rubrique littérature sur Homère, Milman Parry et le chanteur Avdo Međedović, puis le hadith La religion est le bon conseil (Mouslim 55).</description>
+   <itunes:summary>Le sujet du jour : Gadi Eisenkot annonce un gouvernement minoritaire qui pourrait mettre fin au règne de Benyamin Netanyahou, et le vote de confiance qui reste à gagner. L'idée bourse : le yen japonais avant la décision de la Banque du Japon du 18 décembre. Escale à Ithaque pour une rubrique littérature sur Homère, Milman Parry et le chanteur Avdo Međedović, puis le hadith La religion est le bon conseil (Mouslim 55).</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-07.mp3</guid>
+   <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-07.mp3" length="26068077" type="audio/mpeg"/>
+   <itunes:duration>00:36:12</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Dimanche 6 décembre 2026 : la Fed face au spectre de la stagflation</title>
+   <description>Grand dossier : la Réserve fédérale s'apprête à relever ses taux alors que l'emploi recule. Bilan bourse de la semaine et retour sur six idées. Escale à Syracuse et les machines de guerre d'Archimède. Clôture : sourate Al-Isra, versets 23 et 24, la bonté envers les parents.</description>
+   <itunes:summary>Grand dossier : la Réserve fédérale s'apprête à relever ses taux alors que l'emploi recule. Bilan bourse de la semaine et retour sur six idées. Escale à Syracuse et les machines de guerre d'Archimède. Clôture : sourate Al-Isra, versets 23 et 24, la bonté envers les parents.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-06.mp3</guid>
+   <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-06.mp3" length="30998637" type="audio/mpeg"/>
+   <itunes:duration>00:43:03</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Bande-annonce</title>
+   <description>Jules et le capitaine Nemo présentent La Matinale du Nautilus.</description>
+   <itunes:summary>Jules et le capitaine Nemo présentent La Matinale du Nautilus.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-bande-annonce.mp3</guid>
+   <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-bande-annonce.mp3" length="497133" type="audio/mpeg"/>
+   <itunes:duration>00:00:41</itunes:duration>
+   <itunes:episodeType>trailer</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>
