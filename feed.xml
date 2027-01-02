@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>La Matinale du Nautilus</title>
+  <link>https://bnbfbfcxhj-hash.github.io/matinale-nautilus/</link>
+  <atom:link href="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>fr</language>
+  <description>Chaque matin, Jules et le capitaine Nemo font le tour de ce qui compte : le monde, la France, les marchés, la tech, le sport, une rubrique pour apprendre quelque chose et un texte à méditer. Podcast privé, voix de synthèse.</description>
+  <itunes:summary>Chaque matin, Jules et le capitaine Nemo font le tour de ce qui compte : le monde, la France, les marchés, la tech, le sport, une rubrique pour apprendre quelque chose et un texte à méditer. Podcast privé, voix de synthèse.</itunes:summary>
+  <itunes:author>La Matinale du Nautilus</itunes:author>
+  <itunes:owner><itunes:name>La Matinale du Nautilus</itunes:name></itunes:owner>
+  <itunes:image href="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/cover.jpg"/>
+  <image><url>https://bnbfbfcxhj-hash.github.io/matinale-nautilus/cover.jpg</url><title>La Matinale du Nautilus</title><link>https://bnbfbfcxhj-hash.github.io/matinale-nautilus/</link></image>
+  <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <itunes:block>yes</itunes:block>
+  <lastBuildDate>Sat, 02 Jan 2027 05:52:19 +0000</lastBuildDate>
+  <item>
+   <title>Samedi 2 janvier 2027 : les États-Unis et Israël relancent la guerre contre l'Iran</title>
+   <description>Le sujet du jour : la nouvelle vague de frappes américaines et israéliennes contre l'Iran, le guide suprême visé et la riposte dans le Golfe. En bourse, TotalEnergies face au choc pétrolier. Escale à Pointe-Noire au Congo pour l'histoire de Radio-Brazzaville, la voix de la France libre, et en clôture le hadith « La purification est la moitié de la foi » (Mouslim 223).</description>
+   <itunes:summary>Le sujet du jour : la nouvelle vague de frappes américaines et israéliennes contre l'Iran, le guide suprême visé et la riposte dans le Golfe. En bourse, TotalEnergies face au choc pétrolier. Escale à Pointe-Noire au Congo pour l'histoire de Radio-Brazzaville, la voix de la France libre, et en clôture le hadith « La purification est la moitié de la foi » (Mouslim 223).</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2027-01-02.mp3</guid>
+   <pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2027-01-02.mp3" length="25009965" type="audio/mpeg"/>
+   <itunes:duration>00:34:44</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Vendredi 1er janvier 2027 : le cuivre frappé par les droits de douane américains</title>
+   <description>Le sujet du jour : le droit de douane de 15 % sur le cuivre raffiné importé aux États-Unis. En bourse, l'or après sa pire année depuis 2013. Escale à Port-Gentil, après le passage de l'équateur, pour raconter Pierre Savorgnan de Brazza, et en clôture les versets 12 à 14 de la sourate Al-Isra.</description>
+   <itunes:summary>Le sujet du jour : le droit de douane de 15 % sur le cuivre raffiné importé aux États-Unis. En bourse, l'or après sa pire année depuis 2013. Escale à Port-Gentil, après le passage de l'équateur, pour raconter Pierre Savorgnan de Brazza, et en clôture les versets 12 à 14 de la sourate Al-Isra.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2027-01-01.mp3</guid>
+   <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2027-01-01.mp3" length="24157773" type="audio/mpeg"/>
+   <itunes:duration>00:33:33</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Jeudi 31 décembre 2026 : Trump tenté de reprendre la guerre contre l'Iran</title>
+   <description>Le sujet du jour : Donald Trump pèse la reprise de frappes majeures contre l'Iran après une réunion à Mar-a-Lago. En bourse, JPMorgan Chase avant ses résultats du 14 janvier. Escale à Douala pour la rubrique littérature consacrée à Mongo Beti et Main basse sur le Cameroun, puis le hadith n°22 des Quarante d'An-Nawawi.</description>
+   <itunes:summary>Le sujet du jour : Donald Trump pèse la reprise de frappes majeures contre l'Iran après une réunion à Mar-a-Lago. En bourse, JPMorgan Chase avant ses résultats du 14 janvier. Escale à Douala pour la rubrique littérature consacrée à Mongo Beti et Main basse sur le Cameroun, puis le hadith n°22 des Quarante d'An-Nawawi.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-31.mp3</guid>
+   <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-31.mp3" length="24228909" type="audio/mpeg"/>
+   <itunes:duration>00:33:39</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mercredi 30 décembre 2026 : l'Iran refuse de négocier, Washington envisage de reprendre la guerre</title>
+   <description>Sujet du jour : Téhéran rejette les discussions directes proposées par Vance et Bessent pendant que Trump envisage de reprendre la guerre. Bourse : Airbus et son sprint de livraisons de fin d'année. Escale à Akassa, à l'embouchure du Niger, pour les monts de Kong, la chaîne de montagnes qui n'a jamais existé. Clôture : sourate Al-Hachr, versets 18 et 19.</description>
+   <itunes:summary>Sujet du jour : Téhéran rejette les discussions directes proposées par Vance et Bessent pendant que Trump envisage de reprendre la guerre. Bourse : Airbus et son sprint de livraisons de fin d'année. Escale à Akassa, à l'embouchure du Niger, pour les monts de Kong, la chaîne de montagnes qui n'a jamais existé. Clôture : sourate Al-Hachr, versets 18 et 19.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-30.mp3</guid>
+   <pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-30.mp3" length="24306381" type="audio/mpeg"/>
+   <itunes:duration>00:33:45</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mardi 29 décembre 2026 : les États-Unis frappent Cuba</title>
+   <description>Les frappes américaines sur le port de La Havane, la rupture diplomatique et les réactions. En bourse, ASML face à la loi américaine sur les puces. Escale à Lomé pour l'histoire du sac Ghana Must Go, et en clôture le hadith 21 des Quarante d'An-Nawawi.</description>
+   <itunes:summary>Les frappes américaines sur le port de La Havane, la rupture diplomatique et les réactions. En bourse, ASML face à la loi américaine sur les puces. Escale à Lomé pour l'histoire du sac Ghana Must Go, et en clôture le hadith 21 des Quarante d'An-Nawawi.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-29.mp3</guid>
+   <pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-29.mp3" length="24276717" type="audio/mpeg"/>
+   <itunes:duration>00:33:43</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Lundi 28 décembre 2026 : le rapport secret sur les ratés de l'US Air Force en Iran</title>
+   <description>Le sujet du jour : le rapport de la RAND sur les quarante premiers jours de la guerre contre l'Iran, munitions épuisées et communications défaillantes. En bourse, Tesla avant ses livraisons du quatrième trimestre. Escale à Abidjan pour la rubrique IA, tech et outils : le Trou sans Fond, la grande panne des câbles sous-marins de 2024 et comment monter son propre serveur. Clôture : la sourate An-Nahl, verset 90.</description>
+   <itunes:summary>Le sujet du jour : le rapport de la RAND sur les quarante premiers jours de la guerre contre l'Iran, munitions épuisées et communications défaillantes. En bourse, Tesla avant ses livraisons du quatrième trimestre. Escale à Abidjan pour la rubrique IA, tech et outils : le Trou sans Fond, la grande panne des câbles sous-marins de 2024 et comment monter son propre serveur. Clôture : la sourate An-Nahl, verset 90.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-28.mp3</guid>
+   <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-28.mp3" length="23893389" type="audio/mpeg"/>
+   <itunes:duration>00:33:11</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Dimanche 27 décembre 2026 : Cuba, Washington pèse une action militaire</title>
+   <description>Grand dossier sur Cuba, entre options de frappes étudiées à Washington, blocus pétrolier et effondrement de l'île. Bilan de la semaine en Bourse et retour sur nos six idées, escale à Monrovia pour l'histoire du café libérica. Clôture avec le hadith n°20 des Quarante d'An-Nawawi sur la pudeur.</description>
+   <itunes:summary>Grand dossier sur Cuba, entre options de frappes étudiées à Washington, blocus pétrolier et effondrement de l'île. Bilan de la semaine en Bourse et retour sur nos six idées, escale à Monrovia pour l'histoire du café libérica. Clôture avec le hadith n°20 des Quarante d'An-Nawawi sur la pudeur.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-27.mp3</guid>
+   <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-27.mp3" length="31667949" type="audio/mpeg"/>
+   <itunes:duration>00:43:58</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Samedi 26 décembre 2026 : la Finlande abat un missile de croisière russe</title>
+   <description>La Finlande abat ce qui serait un missile de croisière russe armé, et la guerre hybride déborde en Serbie et en Allemagne. Idée bourse : Samsung Electronics avant ses résultats du 7 janvier. Escale à Kamsar en Guinée pour l'histoire de l'aluminium, et clôture sur le verset 7 de la sourate Ibrahim sur la gratitude.</description>
+   <itunes:summary>La Finlande abat ce qui serait un missile de croisière russe armé, et la guerre hybride déborde en Serbie et en Allemagne. Idée bourse : Samsung Electronics avant ses résultats du 7 janvier. Escale à Kamsar en Guinée pour l'histoire de l'aluminium, et clôture sur le verset 7 de la sourate Ibrahim sur la gratitude.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-26.mp3</guid>
+   <pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-26.mp3" length="24273837" type="audio/mpeg"/>
+   <itunes:duration>00:33:42</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Vendredi 25 décembre 2026 : Trump signera la loi sur les puces, Pékin brandit les terres rares</title>
+   <description>Le sujet du jour : la loi américaine sur les exportations de puces que Donald Trump promet de signer et la menace chinoise sur les terres rares. En bourse, l'idée du jour porte sur Lynas Rare Earths. Escale à Saint-Louis du Sénégal pour l'histoire des tirailleurs sénégalais, et clôture avec le hadith 18 des Quarante d'An-Nawawi sur la crainte d'Allah et le bon caractère.</description>
+   <itunes:summary>Le sujet du jour : la loi américaine sur les exportations de puces que Donald Trump promet de signer et la menace chinoise sur les terres rares. En bourse, l'idée du jour porte sur Lynas Rare Earths. Escale à Saint-Louis du Sénégal pour l'histoire des tirailleurs sénégalais, et clôture avec le hadith 18 des Quarante d'An-Nawawi sur la crainte d'Allah et le bon caractère.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-25.mp3</guid>
+   <pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-25.mp3" length="24223437" type="audio/mpeg"/>
+   <itunes:duration>00:33:38</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Jeudi 24 décembre 2026 : Washington prépare des frappes possibles sur Cuba</title>
+   <description>Le sujet du jour : les options militaires américaines contre Cuba, entre drones, exercice à Guantánamo et blocus pétrolier. L'idée bourse porte sur LVMH avant ses résultats annuels de fin janvier. Escale à Nouadhibou pour la géopolitique expliquée du Sahara occidental, puis le verset 159 de la sourate Al Imran sur la douceur et la consultation.</description>
+   <itunes:summary>Le sujet du jour : les options militaires américaines contre Cuba, entre drones, exercice à Guantánamo et blocus pétrolier. L'idée bourse porte sur LVMH avant ses résultats annuels de fin janvier. Escale à Nouadhibou pour la géopolitique expliquée du Sahara occidental, puis le verset 159 de la sourate Al Imran sur la douceur et la consultation.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-24.mp3</guid>
+   <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-24.mp3" length="24904269" type="audio/mpeg"/>
+   <itunes:duration>00:34:35</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mercredi 23 décembre 2026 : le Congrès verrouille les puces, Trump hésite</title>
+   <description>Le Congrès américain vote à l'unanimité une loi qui durcit les exportations de puces vers la Chine et Donald Trump hésite à la signer. En bourse, Cadence Design Systems après sa pire séance depuis 2008. Escale à El Hierro pour la centrale Gorona del Viento, et clôture avec le hadith 15 des Quarante d'An-Nawawi sur la parole, le voisin et l'invité.</description>
+   <itunes:summary>Le Congrès américain vote à l'unanimité une loi qui durcit les exportations de puces vers la Chine et Donald Trump hésite à la signer. En bourse, Cadence Design Systems après sa pire séance depuis 2008. Escale à El Hierro pour la centrale Gorona del Viento, et clôture avec le hadith 15 des Quarante d'An-Nawawi sur la parole, le voisin et l'invité.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-23.mp3</guid>
+   <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-23.mp3" length="24587757" type="audio/mpeg"/>
+   <itunes:duration>00:34:08</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Mardi 22 décembre 2026 : l'Iran élargit ses frappes dans le Golfe</title>
+   <description>Sujet du jour : l'Iran étend ses attaques contre les navires et les pays du Golfe le jour de la rencontre Trump-Eisenkot à Mar-a-Lago. Idée bourse : Imperial Brands avant l'échéance du 24 décembre sur l'offre d'Altria et Japan Tobacco. Escale à Santa Cruz de Tenerife pour une découverte espace et astronomie sur Piazzi Smyth et l'expérience du Teide en 1856, puis clôture sur la sourate Al-Baqara, versets 155 à 157.</description>
+   <itunes:summary>Sujet du jour : l'Iran étend ses attaques contre les navires et les pays du Golfe le jour de la rencontre Trump-Eisenkot à Mar-a-Lago. Idée bourse : Imperial Brands avant l'échéance du 24 décembre sur l'offre d'Altria et Japan Tobacco. Escale à Santa Cruz de Tenerife pour une découverte espace et astronomie sur Piazzi Smyth et l'expérience du Teide en 1856, puis clôture sur la sourate Al-Baqara, versets 155 à 157.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-22.mp3</guid>
+   <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-22.mp3" length="23910381" type="audio/mpeg"/>
+   <itunes:duration>00:33:12</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Lundi 21 décembre 2026 : Artex, l'outil de piratage dopé à l'IA qui inquiète les banques</title>
+   <description>Le sujet du jour : Artex, outil chinois de test d'intrusion devenu l'arme des pirates contre les banques. En bourse, KB Home avant ses résultats. Escale à Essaouira pour Le Crabe aux pinces d'or et la naissance du capitaine Haddock, puis le dix-septième hadith d'An-Nawawi sur l'excellence en toute chose.</description>
+   <itunes:summary>Le sujet du jour : Artex, outil chinois de test d'intrusion devenu l'arme des pirates contre les banques. En bourse, KB Home avant ses résultats. Escale à Essaouira pour Le Crabe aux pinces d'or et la naissance du capitaine Haddock, puis le dix-septième hadith d'An-Nawawi sur l'excellence en toute chose.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-21.mp3</guid>
+   <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-21.mp3" length="24311565" type="audio/mpeg"/>
+   <itunes:duration>00:33:45</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Dimanche 20 décembre 2026 : Trump et Eisenkot face au choix iranien</title>
+   <description>Grand dossier : la rencontre du 22 décembre à Mar-a-Lago entre Donald Trump et Gadi Eisenkot, et la question d'une reprise de la guerre contre l'Iran. Bilan bourse de la semaine avec le retour sur six idées et trois thèses. Escale à Cadix pour l'histoire du taureau d'Osborne, puis le verset 13 de la sourate Al-Hujurat.</description>
+   <itunes:summary>Grand dossier : la rencontre du 22 décembre à Mar-a-Lago entre Donald Trump et Gadi Eisenkot, et la question d'une reprise de la guerre contre l'Iran. Bilan bourse de la semaine avec le retour sur six idées et trois thèses. Escale à Cadix pour l'histoire du taureau d'Osborne, puis le verset 13 de la sourate Al-Hujurat.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-2026-12-20.mp3</guid>
+   <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-2026-12-20.mp3" length="31389165" type="audio/mpeg"/>
+   <itunes:duration>00:43:35</itunes:duration>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Bande-annonce</title>
+   <description>Jules et le capitaine Nemo présentent La Matinale du Nautilus.</description>
+   <itunes:summary>Jules et le capitaine Nemo présentent La Matinale du Nautilus.</itunes:summary>
+   <guid isPermaLink="false">matinale-nautilus-La-Matinale-du-Nautilus-bande-annonce.mp3</guid>
+   <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
+   <enclosure url="https://bnbfbfcxhj-hash.github.io/matinale-nautilus/episodes/La-Matinale-du-Nautilus-bande-annonce.mp3" length="497133" type="audio/mpeg"/>
+   <itunes:duration>00:00:41</itunes:duration>
+   <itunes:episodeType>trailer</itunes:episodeType>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>
